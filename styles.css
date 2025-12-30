@@ -1,0 +1,80 @@
+/*Usando o seletor universal*/
+
+* {
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: "Google Sans", sans-serif;
+}
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    overflow-y: scroll;
+    align-items: center;
+    background-color: #80043A;
+}
+
+h2{
+    color: #80043A;
+}
+.conteudo-completo {
+    width: 90%;
+    max-width: 450px;
+    margin: 15px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    text-align: center;
+    background-color: #fdffd9;
+    border-radius: 5%;
+    
+}
+
+.operacao-deposito,
+.operacao-saque{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+/*alinhando input e botão*/
+.operacao-deposito input,
+.operacao-saque input{
+    flex-grow: 3;
+    flex-basis: 0; 
+    margin-right: 10px;
+}
+
+.operacao-deposito input::placeholder,
+.operacao-saque input::placeholder {
+    color: #000000; 
+    opacity: 1;
+}
+
+
+.operacao-deposito button,
+.operacao-saque button{
+    flex-grow: 2; 
+    flex-basis: 0;
+    border-radius:10px ;
+    border: none;
+    color: rgb(252, 252, 252);
+    background-color: #F60C49;
+}
+button:hover{
+    background-color: #80043A;
+}
+/* Opcional: Ajusta um pequeno espaçamento entre eles */
+.operacao-deposito input,
+.operacao-saque input {
+    margin-right: 10px;
+    border-color: #ccc;
+    border-radius: 10px;
+    padding: 8px;
+    
+}
+input:hover{
+    border-color: #F60C49;
+}
+

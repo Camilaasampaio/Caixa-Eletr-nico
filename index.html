@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caixa Eletrônico 24 horas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <section class="conteudo-completo">
+        <h1>Caixa Eletrônico 24 horas</h1>
+        <h2 id="saldo">Saldo: R$ 0,00</h2>
+
+        <div class="operacao-deposito">
+        <input type="number" id="valorDeposito" placeholder="valor a depositar" min="0">
+        <button onclick="caixaEletronico.depositar()">Depositar</button>
+        </div>
+
+        <div class="operacao-saque">
+        <input type="number" id="valorSaque" placeholder="valor a sacar" min="0">
+        <button onclick="caixaEletronico.sacar()">Sacar</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
